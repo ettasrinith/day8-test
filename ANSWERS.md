@@ -12,3 +12,15 @@ output:
 true
 false
 true
+
+q2)
+prediction:
+3.0
+reason:
+both variables are int so dividing them wihtout type cast give int as output but as the result is stored in double it will be saved as 3.0
+ 
+
+output:
+3.0
+
+
