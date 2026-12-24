@@ -90,3 +90,4 @@ symbol:   method fetch()
 location: variable a of type Animal
 
 
+part 1 done 
