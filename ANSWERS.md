@@ -50,3 +50,20 @@ A
 C
 1
 
+q5)
+
+prediction:
+L2 start
+L3 start
+Caught in main
+Done
+reason: as 5/0 is undeifned as said in class it climbs the stack until it find catch  exception block while aborted the methods so l3 end and l2 end are skipped
+output:
+L2 start
+L3 start
+Caught in main
+Done
+
+
+
+
