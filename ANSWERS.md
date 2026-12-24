@@ -36,3 +36,17 @@ output:
 500
 500
 
+
+q4)
+prediction:
+A
+C
+1
+reason:
+as it goes into fucntion it tries and prints A then finally block should definelty exceute before leave the fucntion so C is printed then the println fucntion in main prints 1 and we return 1 in try block 
+
+output:
+A
+C
+1
+
