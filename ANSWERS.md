@@ -66,4 +66,27 @@ Done
 
 
 
+q6)
+not sure
+
+
+q7)
+
+prediction:
+not compile animal a has no method fetch so it doesnt compile line a.fetch() is the reason
+
+if line deleted
+prediction : 
+Woof
+reason: its because run polymorphism so dog object overidies the sound in method in animal
+
+How to call fetch safely ?
+Not sure
+
+
+output;
+java: cannot find symbol
+symbol:   method fetch()
+location: variable a of type Animal
+
 
