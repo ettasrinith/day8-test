@@ -24,3 +24,15 @@ output:
 3.0
 
 
+q3)
+
+prediction:
+500
+500
+reason:
+1)assiging object to another already declared object keeps same reference as declared one change in one effects other ans is 500
+2) as y has created new object it moves to new reference but doesnt have effect on x so output will be same
+output:
+500
+500
+
