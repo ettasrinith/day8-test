@@ -99,7 +99,14 @@ part 1 done
 
 A1) BILL
 1) only 200 to 400 are charged so we cant direclty multiply 
-2) we can calculate average bills highest bills etc if variables is returned instead of printing in fucntion 
+2) we can calculate average bills highest bills etc if variables is returned instead of printing in fucntion
+A2
 3) integer division assigned to double so we type cast (double) x/y
 4) my logic gives 60. I defend 60 because it is the 2ndhighest distinct score 
 5) after half the loop, every pair has already  swapped into its final position. If it ran to the end, it would swap each pair  again and  original array will be result instead of swapped one
+
+
+#PART 3
+1)Phone is used to identify the customer. If the phone changes after booking, the booking record will break and the same customer may look like a different person.
+2) Because equals() checks the phone number, and both customers have the same phone. With == it would count 0, because the objects are different.
+3)If hashCode is different for equal objects, then in a HashSet they will look like two different customers.
