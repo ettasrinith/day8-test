@@ -11,6 +11,6 @@ public class q7 {
     public static void main(String[] args) {
         Animal a = new Dog();
         System.out.println(a.sound());
-        a.fetch();
+       // a.fetch();
     }
 }

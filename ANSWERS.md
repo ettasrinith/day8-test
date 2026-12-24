@@ -91,3 +91,15 @@ location: variable a of type Animal
 
 
 part 1 done 
+
+
+
+
+#PART 2
+
+A1) BILL
+1) only 200 to 400 are charged so we cant direclty multiply 
+2) we can calculate average bills highest bills etc if variables is returned instead of printing in fucntion 
+3) integer division assigned to double so we type cast (double) x/y
+4) my logic gives 60. I defend 60 because it is the 2ndhighest distinct score 
+5) after half the loop, every pair has already  swapped into its final position. If it ran to the end, it would swap each pair  again and  original array will be result instead of swapped one
